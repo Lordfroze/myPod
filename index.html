@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyPOD</title>
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+</head>
+
+<body>
+  <div class="container">
+    <nav class="navbar bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="img/y.png" alt="Logo" width="50" height="50" class="d-inline-block align-text-center">
+          MyPOD
+        </a>
+      </div>
+    </nav>
+
+    <!-- header -->
+    <div class="card text-center">
+      <div class="card-body">
+        <h5 class="card-title">Welcome to MyPod</h5>
+        <p class="card-text">MyPod is a simple app to help you keep track of your pod.</p>
+        <a href="#userDate" class="btn btn-primary">Mulai Hitung</a>
+      </div>
+      <div class="card-footer text-body-secondary">
+        <p class="fst-italic">Waktu Penggantian Catridge pod yang disarankan adalah sebelum 2 minggu</p>
+      </div>
+    </div>
+    <!-- header end -->
+
+    <div class="row mt-2">
+      <div class="col-md-2">
+        <p>Masukkan Waktu Penggantian</p>
+        <input type="date" id="userDate">
+        <button type="button" class="btn btn-primary mt-2" id="hitung">Hitung</button>
+      </div>
+
+      <div class="col-md-6">
+        <div class="table-responsive">
+          <table class="table table-bordered border-primary">
+            <thead>
+              <tr>
+                <th scope="col">Hari ini</th>
+                <td scope="col">Waktu Penggantian</td>
+                <td scope="col">2 Minggu lagi</td>
+                <td scope="col">Penggantian Berikutnya</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td id="today"></td>
+                <td id="usage"></td>
+                <td id="hasil"></td>
+                <td id="nextrenewal"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="col-md border border-primary">
+        <img src="img/pod.png" class="img-fluid" alt="..." width="500px" id="podimage">
+      </div>
+    </div>
+</div>
+
+  </div>
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
